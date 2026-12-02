@@ -11,5 +11,13 @@ export {default as treemapBinary} from "./treemap/binary.js";
 export {default as treemapDice} from "./treemap/dice.js";
 export {default as treemapSlice} from "./treemap/slice.js";
 export {default as treemapSliceDice} from "./treemap/sliceDice.js";
+export {default as treemapFixedDirection} from "./treemap/fixedDirection.js";
 export {default as treemapSquarify} from "./treemap/squarify.js";
 export {default as treemapResquarify} from "./treemap/resquarify.js";
+export {
+  POSTER_WIDTH,
+  POSTER_HEIGHT,
+  posterData,
+  layoutPoster,
+  recutPoster
+} from "./treemap/poster.js";
